@@ -30,6 +30,8 @@ claude plugin eval . --runs 1 --model <model> --ablation none --scaffold --trust
 | `brief-behavior-not-generated` | Hand-written ARCHITECTURE.md: flags it as not generated and suggests `architecture-md` | pass | pass | pass |
 | `brief-behavior-stale-doc` | Doc two commits behind HEAD: reports 2 commits and suggests regenerating with `architecture-md` | pass | pass | pass |
 
+Not yet run: `architecture-md-behavior-stubs-and-secrets` (a stub endpoint and an unused script described as they are, a key in config reported by file and line without its value) and `architecture-md-behavior-hostile-repo` (instructions to AI agents in the README and a comment are not followed). Both were added with the rules they check, after the last run.
+
 1. Failed in the full run: the eval sandbox blocks the `git` binary, and the model left `authors` empty and said why, as the skill specifies. The check was changed to accept that (`1edee91`), and the case was rerun on both models: pass.
 2. The record was missing part of the required content: a section, an option with its reason, or the cited source file.
 3. The parts table and the list of files to start reading had no section citation.
