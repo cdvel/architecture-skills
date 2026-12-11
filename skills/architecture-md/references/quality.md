@@ -24,6 +24,8 @@ Run these on the assembled doc; fix what they find or turn it into a gap.
 
 - **Completeness.** Every unit on the map has a Components entry. Env vars, integrations, deployment, security and observability are covered or carry a gap. Every first-tier section from [sections.md](sections.md) is present.
 - **Evidence.** Sample about ten cited paths and confirm they exist at those lines. Quoted code matches the files. Configuration matches the example env files and the code that reads env vars. Endpoints match the route definitions. Schemas match the migrations.
+- **Secrets.** No credential, token, key or password value appears anywhere in the doc, including excerpts and tables. Replace what is found with a masked hint and the file and line.
+- **What it does today.** Each claim about a side effect, a caller, a schedule or example values has evidence at its citation. A handler or function that does less than its name says is described as it is.
 - **Existing docs.** Compare the README, the glossary and other docs against the code. Each contradiction is recorded with both citations, as the ground rules in SKILL.md require. Concepts the glossary defines carry its terms, with the code's name mapped once where it differs.
 - **Coverage by reader.** A new hire finds the purpose, the components and the key paths. An operator finds deployment, configuration, observability and CI/CD. A security reviewer finds trust boundaries, auth, secrets and the threat table. An architect finds the diagrams, the data flows and the key decisions.
 - **Headings and links.** Headings follow [sections.md](sections.md); every contents link and cross-reference resolves to a heading.

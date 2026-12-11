@@ -251,7 +251,7 @@ Full reply: [`examples/image-resizer/BRIEF.md`](examples/image-resizer/BRIEF.md)
 
 ## Tests
 
-`evals/` has 47 cases for `claude plugin eval`: 28 check that each skill loads for its own requests and not for others, and 19 check behavior on small test repos. Results of the last run: [`evals/RESULTS.md`](evals/RESULTS.md).
+`evals/` has 49 cases for `claude plugin eval`: 28 check that each skill loads for its own requests and not for others, and 21 check behavior on small test repos. Results of the last run: [`evals/RESULTS.md`](evals/RESULTS.md).
 
 ## Background
 
